@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Bank System.vcxproj" Id="dd7590be-b122-4e6a-9dc1-64d8575a15f1" />
+</Solution>

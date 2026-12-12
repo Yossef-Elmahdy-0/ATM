@@ -39,10 +39,6 @@ Console-based bank management system written in **C++** using **Object-Oriented 
 
 > Demo data only.
 
-## 📸 Screenshots
-![Login](screenshots/login.png)
-![Main Menu](screenshots/menu.png)
-
 ## 🗺️ Roadmap
 - [ ] Permissions system
 - [ ] Save data to files

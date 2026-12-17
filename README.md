@@ -39,11 +39,5 @@ Console-based bank management system written in **C++** using **Object-Oriented 
 
 > Demo data only.
 
-## 🗺️ Roadmap
-- [ ] Permissions system
-- [ ] Save data to files
-- [ ] Transfer between accounts
-- [ ] Transaction history
-
 ## 👤 Author
 **Yossef Elmahdy** - [GitHub](https://github.com/Yossef-Elmahdy-0)
